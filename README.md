@@ -2,11 +2,21 @@
 
 ## Ελληνικά
 
-Το Windowkind προτείνει σε ποιο δωμάτιο και ποια ώρα ταιριάζει καλύτερα μια δραστηριότητα, με βάση το φως και την ησυχία του σπιτιού. Διάλεξε ανάμεσα σε διάβασμα, συγκέντρωση, βιντεοκλήση ή χαλάρωση, επίλεξε διάρκεια και σύγκρινε Today, Tomorrow και Saturday.
+Το Windowkind προτείνει σε ποιο δωμάτιο και ποια ώρα ταιριάζει καλύτερα μια δραστηριότητα, με βάση το φως και την ησυχία του σπιτιού. Διάλεξε ανάμεσα σε διάβασμα, συγκέντρωση, βιντεοκλήση ή χαλάρωση, επίλεξε διάρκεια και σύγκρινε τις επόμενες επτά ημέρες.
+
+### Τι νέο υπάρχει στο V2
+
+- Σύντομη εισαγωγή για νέους χρήστες και επεξήγηση των ενδεικτικών βαθμολογιών.
+- Επιλογή ημέρας για τις επόμενες επτά ημέρες, χρονικού διαστήματος και διάρκειας.
+- Σήμανση δωματίων ως διαθέσιμων ή μη διαθέσιμων.
+- Χρονόμετρο συνεδρίας και αξιολόγηση μετά την ολοκλήρωση.
+- Πρόσφατες συνεδρίες και αξιολογήσεις στο My moments.
+
+Δες το [report των πέντε αξιολογήσεων και τις αποφάσεις V2](V2_FEEDBACK.md).
 
 ### Δοκίμασε το mockup
 
-Άνοιξε το index.html σε σύγχρονο browser ή εκτέλεσε node serve.mjs και επισκέψου το http://127.0.0.1:4173. Διάλεξε δραστηριότητα, διάρκεια και ημέρα. Άνοιξε μια πρόταση για να δεις γιατί ταιριάζει και αποθήκευσέ τη. Στο My moments μπορείς να αφήσεις αξιολόγηση. Στο My rooms πρόσθεσε δωμάτιο ή καταχώρησε το φως και τον θόρυβο.
+Άνοιξε το index.html σε σύγχρονο browser ή εκτέλεσε node serve.mjs και επισκέψου το http://127.0.0.1:4173. Διάλεξε δραστηριότητα, διάρκεια, ημέρα και το διάστημα που είσαι διαθέσιμος. Άνοιξε μια πρόταση για να δεις γιατί ταιριάζει, ξεκίνα χρονόμετρο ή αποθήκευσέ τη για αργότερα. Στο My moments μπορείς να αφήσεις αξιολόγηση. Στο My rooms πρόσθεσε δωμάτιο ή καταχώρησε το φως και τον θόρυβο.
 
 Οι ώρες και οι βαθμολογίες είναι ενδεικτικά δεδομένα. Δεν υπάρχει εκπαιδευμένο μοντέλο, ζωντανά δεδομένα ή backend. Οι αλλαγές αποθηκεύονται τοπικά στον browser.
 
@@ -16,11 +26,11 @@
 
 ## English
 
-Windowkind recommends a room and time for an activity based on the changing light and quiet in your home. Choose reading, focused work, a video call or unwinding, select a duration, then compare Today, Tomorrow and Saturday.
+Windowkind recommends a room and time for an activity based on the changing light and quiet in your home. Choose reading, focused work, a video call or unwinding, select a duration and free time window, then compare suggestions across the next seven days.
 
 ### Try the mockup
 
-Open index.html in a modern browser, or run node serve.mjs and visit http://127.0.0.1:4173. Choose an activity, duration and day. Open a suggestion to see why it fits and save it. Leave a comfort rating in My moments. Add a room or log light and noise in My rooms.
+Open index.html in a modern browser, or run node serve.mjs and visit http://127.0.0.1:4173. Choose an activity, duration, day and free time window. Open a suggestion to see why it fits, start a timed session or save it. Mark a room unavailable or log its light and noise in My rooms.
 
 Times and scores are illustrative. There is no trained model, live data or backend. Changes are saved locally in the browser.
 

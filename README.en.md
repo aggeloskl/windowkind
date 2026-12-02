@@ -16,15 +16,25 @@ Each suggestion combines an activity, a room and a time, learning from room obse
 - Sun Surveyor: https://play.google.com/store/apps/details?id=com.ratana.sunsurveyor
 - Sunnook: https://sunnook.app/
 
+## V2 updates
+
+- A first-run introduction explains the purpose of the app and its illustrative fit scores.
+- Choose one of the next seven days, a free time window and a session duration.
+- Mark rooms unavailable so they are excluded from suggestions.
+- Start a timed session and leave feedback when it ends.
+- See recent sessions and ratings in My moments.
+
+Read the [five-review report and V2 decisions](V2_FEEDBACK.md).
+
 ## Try the mockup
 
 Open index.html in a modern browser, or run node serve.mjs and visit http://127.0.0.1:4173. No installation is required.
 
 1. On Today, choose an activity and duration.
-2. Select Today, Tomorrow or Saturday to compare example times.
-3. Open a suggestion, read why it fits, and save it.
+2. Choose any of the next seven days and a time window to compare example suggestions.
+3. Open a suggestion, read why it fits, start a timed session or save it for later.
 4. In My moments, rate comfort or remove the saved moment.
-5. In My rooms, add a room or log light and noise.
+5. In My rooms, add a room, mark it unavailable or log light and noise.
 
 Times, scores and charts are examples. There is no trained model, live data, sensor access, account connection or backend. Changes stay in this browser. Google Fonts is optional.
 
