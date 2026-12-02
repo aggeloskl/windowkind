@@ -30,6 +30,8 @@ Read the [five-review report and V2 decisions](V2_FEEDBACK.md).
 
 Open index.html in a modern browser, or run node serve.mjs and visit http://127.0.0.1:4173. No installation is required.
 
+View [V1 and V2 side by side, with the changes highlighted](compare.html).
+
 1. On Today, choose an activity and duration.
 2. Choose any of the next seven days and a time window to compare example suggestions.
 3. Open a suggestion, read why it fits, start a timed session or save it for later.

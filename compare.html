@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>Windowkind · V1 και V2</title>
+  <style>
+    :root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#203a31;background:#f6f3eb;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0;padding:28px clamp(14px,3vw,48px) 42px}
+    .wrap{max-width:1540px;margin:auto}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:22px;margin-bottom:20px}
+    .brand{font-size:12px;letter-spacing:.16em;font-weight:800;text-transform:uppercase;color:#697b68}.brand b{color:#203a31}
+    h1{font-family:Georgia,serif;font-size:clamp(32px,4vw,54px);line-height:1;margin:11px 0 10px;letter-spacing:-.04em}
+    .intro{color:#65736a;margin:0;max-width:700px;line-height:1.55}.legend{display:inline-flex;align-items:center;gap:9px;padding:10px 13px;background:#fff;border:1px solid #e6dfd0;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap;margin-top:30px}
+    .dot{width:13px;height:13px;border:3px solid #e66c32;border-radius:4px;box-shadow:0 0 0 3px #fbe0d0}
+    .changes{display:flex;gap:9px;overflow-x:auto;padding:2px 2px 15px;margin-bottom:5px}.change{flex:0 0 auto;background:#fff;border:1px solid #e7dfd1;border-radius:999px;padding:9px 13px;color:#395246;font-size:12px;font-weight:650}.change::before{content:"+";display:inline-grid;place-items:center;width:19px;height:19px;margin-right:7px;border-radius:50%;background:#ffeadb;color:#c44f20;font-weight:900}
+    .compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.panel{background:#fff;border:1px solid #e5dfd4;border-radius:20px;padding:13px;box-shadow:0 10px 30px #28392b0b;min-width:0}.panel.v2{border:2px solid #e66c32;box-shadow:0 0 0 5px #f9e3d5,0 12px 32px #28392b12}
+    .panel-head{display:flex;justify-content:space-between;align-items:center;padding:5px 5px 12px;gap:10px}.panel-head h2{font-size:15px;margin:0}.ver{font-size:10px;letter-spacing:.1em;font-weight:850;padding:7px 10px;border-radius:99px;background:#edf0e7;color:#62735c}.v2 .ver{background:#e66c32;color:#fff}.caption{font-size:11px;color:#738077;padding:0 5px 10px}
+    iframe{width:100%;height:min(1130px,calc(100vh - 230px));min-height:790px;border:1px solid #eee9df;border-radius:12px;background:#f8f7f1;display:block}
+    .footer{font-size:11px;color:#758078;margin:16px 3px 0;line-height:1.5}
+    @media(max-width:850px){body{padding:20px 14px}.top{display:block}.legend{margin-top:14px}.compare{grid-template-columns:1fr}.panel{max-width:640px;margin:auto;width:100%}iframe{height:850px;min-height:740px}}
+    @media(max-width:480px){iframe{height:780px;min-height:700px}.panel{padding:9px;border-radius:15px}.panel.v2{box-shadow:0 0 0 3px #f9e3d5,0 12px 32px #28392b12}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div><div class="brand"><b>Windowkind</b> · prototype review</div><h1>Πρώτο mockup και V2</h1><p class="intro">Σύγκρινε την αρχική έκδοση με τις αλλαγές που έγιναν μετά τα σχόλια των reviewers. Τα πορτοκαλί περιγράμματα δείχνουν τα νέα ή βελτιωμένα σημεία.</p></div>
+      <div class="legend"><span class="dot"></span> ΝΕΟ / ΑΛΛΑΓΗ ΣΤΟ V2</div>
+    </header>
+    <div class="changes" aria-label="Αλλαγές στο V2">
+      <span class="change">7 ημέρες και συγκεκριμένες ώρες</span><span class="change">Επεξήγηση ενδεικτικού score</span><span class="change">Διαθεσιμότητα δωματίου</span><span class="change">Χρονόμετρο συνεδρίας και αξιολόγηση</span><span class="change">Πιο σαφής πρώτη εισαγωγή</span>
+    </div>
+    <section class="compare" aria-label="Παράθεση mockup V1 και V2">
+      <article class="panel">
+        <div class="panel-head"><h2>Αρχικό mockup</h2><span class="ver">V1 · HW1</span></div><div class="caption">Η πρώτη έκδοση της εφαρμογής</div>
+        <iframe title="Αρχικό mockup Windowkind V1" src="v1/index.html"></iframe>
+      </article>
+      <article class="panel v2">
+        <div class="panel-head"><h2>Βελτιωμένο mockup</h2><span class="ver">V2 · ΜΕΤΑ ΤΟ FEEDBACK</span></div><div class="caption">Οι προσθήκες και αλλαγές επισημαίνονται μέσα στην εφαρμογή</div>
+        <iframe id="v2" title="Windowkind V2 με επισημασμένες αλλαγές" src="index.html"></iframe>
+      </article>
+    </section>
+    <p class="footer">Και τα δύο mockup είναι διαδραστικά. Μπορείς να δοκιμάσεις τα κουμπιά σε κάθε έκδοση ξεχωριστά. Οι προτάσεις και τα ποσοστά του prototype είναι ενδεικτικά.</p>
+  </main>
+  <script>
+    const frame=document.querySelector('#v2');
+    frame.addEventListener('load',()=>{
+      try{
+        const doc=frame.contentDocument;
+        const style=doc.createElement('style');
+        style.textContent=`#screen .chips[aria-label="Choose day"],#time-window,.match,button[data-availability],#start-session,.welcome-steps,.welcome-note{outline:3px solid #e66c32!important;outline-offset:3px!important;box-shadow:0 0 0 6px #fbe1d2!important;position:relative}#time-window{background:#fff3e9!important}#screen .chips[aria-label="Choose day"]:before{content:"ΝΕΟ ΣΤΟ V2";display:block;width:max-content;background:#e66c32;color:#fff;border-radius:5px;padding:4px 7px;font:800 9px Arial;letter-spacing:.08em;margin-bottom:5px}.match:after{content:" ΝΕΟ";color:#c44f20;font-size:8px;font-weight:900}`;
+        doc.head.appendChild(style);
+        const closeGuide=()=>{const start=doc.querySelector('#welcome-start');if(start)start.click()};
+        closeGuide();setTimeout(closeGuide,350);
+      }catch(e){console.warn('Could not highlight V2 elements',e)}
+    });
+  </script>
+</body>
+</html>
