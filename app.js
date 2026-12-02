@@ -44,3 +44,12 @@ document.querySelectorAll('[data-rating]').forEach(x=>x.onclick=()=>{state.saved
 $('#dialog').close();saved();toast('Thanks — feedback saved')})})}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render()})
 $('#about').onclick=()=>modal('<div class="label">MEET WINDOWKIND</div><h2>Your home has<br>a rhythm.</h2><p>Windowkind recommends a room and a time for reading, focused work, video calls or unwinding. It aims to learn the changing light and quiet of your own home.</p><h3>Try the prototype</h3><p>1. Choose an activity and duration on Today.<br>2. Explore and save a suggested moment.<br>3. Open My moments to leave feedback.<br>4. Add a room or log conditions in My rooms.</p><p class="note">This is a clickable mobile concept. All forecasts are illustrative. No accounts, notifications, external data, sensors, or AI training are connected. Changes stay in this browser.</p>');render();
+// First-visit guide: explain the purpose and the sample fit score before exploration.
+function showWelcome(){
+  modal('<div class="label">A QUICK INTRODUCTION</div><h2>Find a room that fits your moment.</h2><p>Windowkind helps you choose a room and time for reading, focused work, video calls or unwinding, based on the light and quiet in your home.</p><ol class="welcome-steps"><li><span>Choose an activity and how much time you have.</span></li><li><span>Compare the suggested rooms and times.</span></li><li><span>Open a suggestion to see why it fits, then save it if you like.</span></li></ol><div class="welcome-note"><strong>About the fit score</strong><br>It compares sample room conditions with your activity — for example, quiet for focused work or soft light for reading. The scores are illustrative, not live predictions.</div><button class="primary" id="welcome-start">Sounds good — explore</button>');
+  $('#welcome-start').onclick=()=>{try{localStorage.setItem('windowkind-welcome-seen','yes')}catch{};$('#dialog').close()};
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  $('#about').onclick=showWelcome;
+  try{if(localStorage.getItem('windowkind-welcome-seen')!=='yes')showWelcome()}catch{showWelcome()}
+});
