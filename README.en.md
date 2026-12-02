@@ -19,7 +19,7 @@ Each suggestion combines an activity, a room and a time, learning from room obse
 ## V2 updates
 
 - A first-run introduction explains the purpose of the app and its illustrative fit scores.
-- Choose one of the next seven days, a time range across all 24 hours in 15-minute increments, and a flexible 5–240 minute session length.
+- Choose one of the next seven days, 24-hour availability in 30-minute increments, and a 15–240 minute session length in 15-minute increments. End times only include times after the selected start.
 - Use a checkbox to include or exclude rooms from suggestions.
 - Track a session with a progress card and leave feedback when it ends.
 - See recent sessions and ratings in My moments.
@@ -32,8 +32,8 @@ Open index.html in a modern browser, or run node serve.mjs and visit http://127.
 
 View [V1 and V2 side by side, with the changes highlighted](compare.html).
 
-1. On Today, choose an activity and a session length from 5 to 240 minutes.
-2. Choose any of the next seven days and set start and end times anywhere in the 24-hour day, in 15-minute increments.
+1. On Today, choose an activity and a session length from 15 to 240 minutes, in 15-minute increments.
+2. Choose any of the next seven days and set start and end times anywhere in the 24-hour day, in 30-minute increments. End times follow the selected start, including into the next day.
 3. Open a suggestion, read why it fits, start a timed session or save it for later.
 4. In My moments, rate comfort or remove the saved moment.
 5. In My rooms, add a room, toggle its availability checkbox or log light and noise.
