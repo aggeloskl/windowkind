@@ -4,3 +4,23 @@
 .controls{flex-wrap:wrap}#time-window{max-width:100%}
 
 .session-banner[hidden]{display:none}
+.schedule-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:11px;background:#fffef9;border:1px solid var(--line);border-radius:14px;margin:12px 0 22px;align-items:end}
+.schedule-field{display:flex;min-width:0;flex-direction:column;gap:6px}
+.schedule-controls label{font-size:11px;font-weight:600;color:var(--muted)}
+.schedule-controls select{width:100%;min-width:0;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 4px;color:var(--ink);font-size:12px}
+.duration-field{display:flex;width:100%;align-items:center;border:1px solid var(--line);background:#fff;border-radius:9px;padding:0 7px;gap:3px}
+.duration-field input{width:100%;min-width:0;padding:8px 0;border:0;background:transparent;color:var(--ink);font-weight:700;text-align:center;outline:none}
+.duration-field span{font-size:11px;color:var(--muted)}
+.schedule-note{grid-column:1/-1;margin-top:-3px}
+.availability-toggle{display:flex;align-items:center;gap:9px;width:max-content;max-width:100%;margin:12px 0 6px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#f8f8f2;font-size:12px;cursor:pointer}
+.availability-toggle input{width:17px;height:17px;margin:0;accent-color:var(--ink)}
+.session-banner:not([hidden]){display:block}
+.session-banner{margin:12px 14px;padding:15px 16px 13px;border:1px solid #cbd9c9;border-radius:16px;background:linear-gradient(120deg,#edf3e9,#fffef9);box-shadow:0 5px 16px #253f3510}
+.session-main{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.session-main strong{display:block;margin-top:5px;font-size:14px}
+.session-clock{font:700 26px/1 'DM Sans',sans-serif;letter-spacing:-1px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.session-progress{height:6px;border-radius:20px;background:#dfe6d9;margin:14px 0 9px;overflow:hidden}
+.session-progress i{height:100%;display:block;background:#7e9a6d;border-radius:inherit;transition:width .6s linear}
+.session-actions{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px}
+.session-actions .textbtn{color:#7b4936;text-decoration:none;font-weight:700}
+@media(max-width:390px){.schedule-controls{gap:7px}.schedule-controls input[type=time]{font-size:12px}.session-banner{margin:10px 10px}.session-clock{font-size:23px}}

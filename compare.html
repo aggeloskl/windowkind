@@ -29,7 +29,7 @@
       <div class="legend"><span class="dot"></span> ΝΕΟ / ΑΛΛΑΓΗ ΣΤΟ V2</div>
     </header>
     <div class="changes" aria-label="Αλλαγές στο V2">
-      <span class="change">7 ημέρες και συγκεκριμένες ώρες</span><span class="change">Επεξήγηση ενδεικτικού score</span><span class="change">Διαθεσιμότητα δωματίου</span><span class="change">Χρονόμετρο συνεδρίας και αξιολόγηση</span><span class="change">Πιο σαφής πρώτη εισαγωγή</span>
+      <span class="change">Ελεύθερη διάρκεια και ωράριο 24ώρου</span><span class="change">Επεξήγηση ενδεικτικού score</span><span class="change">Checkbox διαθεσιμότητας δωματίου</span><span class="change">Κάρτα συνεδρίας με πρόοδο</span><span class="change">Πιο σαφής πρώτη εισαγωγή</span>
     </div>
     <section class="compare" aria-label="Παράθεση mockup V1 και V2">
       <article class="panel">
@@ -49,7 +49,7 @@
       try{
         const doc=frame.contentDocument;
         const style=doc.createElement('style');
-        style.textContent=`#screen .chips[aria-label="Choose day"],#time-window,.match,button[data-availability],#start-session,.welcome-steps,.welcome-note{outline:3px solid #e66c32!important;outline-offset:3px!important;box-shadow:0 0 0 6px #fbe1d2!important;position:relative}#time-window{background:#fff3e9!important}#screen .chips[aria-label="Choose day"]:before{content:"ΝΕΟ ΣΤΟ V2";display:block;width:max-content;background:#e66c32;color:#fff;border-radius:5px;padding:4px 7px;font:800 9px Arial;letter-spacing:.08em;margin-bottom:5px}.match:after{content:" ΝΕΟ";color:#c44f20;font-size:8px;font-weight:900}`;
+        style.textContent=`#screen .chips[aria-label="Choose day"],#duration,#free-from,#free-until,.duration-field,.match,.availability-toggle,.session-banner:not([hidden]),#start-session,.welcome-steps,.welcome-note{outline:3px solid #e66c32!important;outline-offset:3px!important;box-shadow:0 0 0 6px #fbe1d2!important;position:relative}#duration,#free-from,#free-until{background:#fff3e9!important}#screen .chips[aria-label="Choose day"]:before{content:"ΝΕΟ ΣΤΟ V2";display:block;width:max-content;background:#e66c32;color:#fff;border-radius:5px;padding:4px 7px;font:800 9px Arial;letter-spacing:.08em;margin-bottom:5px}.match:after{content:" ΝΕΟ";color:#c44f20;font-size:8px;font-weight:900}`;
         doc.head.appendChild(style);
         const closeGuide=()=>{const start=doc.querySelector('#welcome-start');if(start)start.click()};
         closeGuide();setTimeout(closeGuide,350);
